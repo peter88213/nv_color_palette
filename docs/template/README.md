@@ -24,7 +24,12 @@ then apply it to the element selected in the *novelibre* project tree.
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion+
+- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion - 5.68
+
+> [!IMPORTANT]
+>
+> As of *novelibre* 5.69, this feature is included, so please don't install *nv_color_palette*
+> if you use an up-to-date version of *novelibre*.
 
 
 ## Download and install
